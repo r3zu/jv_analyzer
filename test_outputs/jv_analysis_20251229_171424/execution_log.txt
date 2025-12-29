@@ -1,0 +1,83 @@
+2025-12-29 17:14:24 - INFO - ================================================================================
+2025-12-29 17:14:24 - INFO - JV Curve Analysis Pipeline Started
+2025-12-29 17:14:24 - INFO - ================================================================================
+2025-12-29 17:14:24 - INFO - Output directory: /home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/software/test_outputs/jv_analysis_20251229_171424
+2025-12-29 17:14:24 - INFO - Area: 0.42 cm²
+2025-12-29 17:14:24 - INFO - Temperature: 298.15 K
+2025-12-29 17:14:24 - INFO - Thickness: 1.0 cm
+2025-12-29 17:14:24 - INFO - Number of files: 8
+2025-12-29 17:14:24 - INFO - Dark file provided: /home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/20250715_Multispectra/Dark/EW152.xlsx
+2025-12-29 17:14:24 - INFO - Light intensity files: ['0.1', '0.2', '0.3', '0.5', '0.7', '1', '1.2']
+2025-12-29 17:14:24 - INFO - --------------------------------------------------------------------------------
+2025-12-29 17:14:24 - INFO - Step 1: Creating combined IV curves plot
+2025-12-29 17:14:26 - INFO - ✓ Combined IV curves plot saved: /home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/software/test_outputs/jv_analysis_20251229_171424/combined_iv_curves.png
+2025-12-29 17:14:26 - INFO - --------------------------------------------------------------------------------
+2025-12-29 17:14:26 - INFO - Step 2: Processing individual files and extracting features
+2025-12-29 17:14:26 - INFO -   Processing 0.1 sun: /home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/20250715_Multispectra/100/EW152.xlsx
+2025-12-29 17:14:26 - INFO -     ✓ Voc = 0.7376 V, Jgen = 3.2633e+00 mA/cm²
+2025-12-29 17:14:26 - INFO -   Processing 0.2 sun: /home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/20250715_Multispectra/200/EW152.xlsx
+2025-12-29 17:14:26 - INFO -     ✓ Voc = 0.7561 V, Jgen = 4.9386e+00 mA/cm²
+2025-12-29 17:14:26 - INFO -   Processing 0.3 sun: /home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/20250715_Multispectra/300/EW152.xlsx
+2025-12-29 17:14:26 - INFO -     ✓ Voc = 0.7716 V, Jgen = 8.2382e+00 mA/cm²
+2025-12-29 17:14:26 - INFO -   Processing 0.5 sun: /home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/20250715_Multispectra/500/EW152.xlsx
+2025-12-29 17:14:26 - INFO -     ✓ Voc = 0.7716 V, Jgen = 8.2382e+00 mA/cm²
+2025-12-29 17:14:26 - INFO -   Processing 0.7 sun: /home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/20250715_Multispectra/700/EW152.xlsx
+2025-12-29 17:14:26 - INFO -     ✓ Voc = 0.7797 V, Jgen = 1.1654e+01 mA/cm²
+2025-12-29 17:14:26 - INFO -   Processing 1 sun: /home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/20250715_Multispectra/1000/EW152.xlsx
+2025-12-29 17:14:26 - INFO -     ✓ Voc = 0.7851 V, Jgen = 1.6450e+01 mA/cm²
+2025-12-29 17:14:26 - INFO -   Processing 1.2 sun: /home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/20250715_Multispectra/1200/EW152.xlsx
+2025-12-29 17:14:26 - INFO -     ✓ Voc = 0.7858 V, Jgen = 2.0008e+01 mA/cm²
+2025-12-29 17:14:26 - INFO - ✓ Successfully processed 7 files
+2025-12-29 17:14:26 - INFO - --------------------------------------------------------------------------------
+2025-12-29 17:14:26 - INFO - Step 3: Performing global linear fit (ln(Jgen) vs Voc)
+2025-12-29 17:14:28 - INFO - ✓ Global fit completed: n_id = 1.0879, J0 = 9.7179e-12 mA/cm², R² = 0.9432
+2025-12-29 17:14:28 - INFO -   Plot saved: /home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/software/test_outputs/jv_analysis_20251229_171424/global_fit_lnJgen_vs_Voc.png
+2025-12-29 17:14:28 - INFO - Using specified 1-sun intensity: 1
+2025-12-29 17:14:28 - INFO - --------------------------------------------------------------------------------
+2025-12-29 17:14:28 - INFO - Step 4: Performing nonlinear diode equation fit
+2025-12-29 17:14:31 - INFO - ✓ Nonlinear fit completed:
+2025-12-29 17:14:31 - INFO -   n_id (nonlinear) = 1.1131
+2025-12-29 17:14:31 - INFO -   n_id (from slope) = 1.1131
+2025-12-29 17:14:31 - INFO -   J0 = 1.7869e-11 mA/cm²
+2025-12-29 17:14:31 - INFO -   R² = 0.9338
+2025-12-29 17:14:31 - INFO -   Plot saved: /home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/software/test_outputs/jv_analysis_20251229_171424/nonlinear_diode_fit.png
+2025-12-29 17:14:31 - INFO - --------------------------------------------------------------------------------
+2025-12-29 17:14:31 - INFO - Step 5: Creating 1-sun IV curve with parameters plot
+2025-12-29 17:14:31 - ERROR - ✗ Failed to create 1-sun plot: name 'np' is not defined
+2025-12-29 17:14:31 - INFO - --------------------------------------------------------------------------------
+2025-12-29 17:14:31 - INFO - Step 6: Calculating series resistance
+2025-12-29 17:14:31 - INFO -   1-sun Voc = 0.7851 V
+2025-12-29 17:14:31 - INFO -   1-sun Jgen = 1.6450e+01 mA/cm²
+2025-12-29 17:14:31 - INFO -   Real slope at Voc = 65.0876 mA/cm²/V
+2025-12-29 17:14:31 - INFO - ✓ Series resistance calculated:
+2025-12-29 17:14:31 - INFO -   Rs = 32.4414 Ω
+2025-12-29 17:14:31 - INFO -   σ = 7.3392e-02 S/cm
+2025-12-29 17:14:31 - INFO -   α = 0.1132
+2025-12-29 17:14:31 - INFO - --------------------------------------------------------------------------------
+2025-12-29 17:14:31 - INFO - Step 7: Fitting dark JV curve
+2025-12-29 17:14:31 - INFO -   Dark file loaded: /home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/20250715_Multispectra/Dark/EW152.xlsx
+2025-12-29 17:14:31 - INFO -   7a: Fitting parallel resistance (Rp) with fixed parameters
+2025-12-29 17:14:34 - INFO -     ✓ Rp = 258.9595 Ω, R² = -inf
+2025-12-29 17:14:34 - INFO -     Plot saved: /home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/software/test_outputs/jv_analysis_20251229_171424/dark_jv_fit_Rp.png
+2025-12-29 17:14:34 - INFO -   7b: Performing full 4-parameter fit
+2025-12-29 17:14:40 - INFO -     ✓ Full fit completed:
+2025-12-29 17:14:40 - INFO -       J0 = 5.2437e-09 mA/cm²
+2025-12-29 17:14:40 - INFO -       n_id = 1.5735
+2025-12-29 17:14:40 - INFO -       Rs = 22.7615 Ω
+2025-12-29 17:14:40 - INFO -       Rp = 10301.7748 Ω
+2025-12-29 17:14:40 - INFO -       R² = 0.9994
+2025-12-29 17:14:40 - INFO -     Plot saved: /home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/software/test_outputs/jv_analysis_20251229_171424/dark_jv_full_fit.png
+2025-12-29 17:14:40 - INFO - --------------------------------------------------------------------------------
+2025-12-29 17:14:40 - INFO - Step 8: Calculating legacy slope parameters
+2025-12-29 17:14:40 - INFO -   S0 (pseudo) = -588.5150 mA/cm²/V
+2025-12-29 17:14:40 - INFO -   S_real = 65.0876 mA/cm²/V
+2025-12-29 17:14:40 - INFO -   α = 0.1106
+2025-12-29 17:14:40 - INFO -   Rs_int (legacy) = 32.5351 Ω
+2025-12-29 17:14:40 - INFO -   σ (legacy) = 7.3181e-02 S/cm
+2025-12-29 17:14:40 - INFO - --------------------------------------------------------------------------------
+2025-12-29 17:14:40 - INFO - Step 9: Saving results to JSON
+2025-12-29 17:14:40 - INFO - Results saved to: /home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/software/test_outputs/jv_analysis_20251229_171424/results.json
+2025-12-29 17:14:40 - INFO - ================================================================================
+2025-12-29 17:14:40 - INFO - Pipeline completed successfully!
+2025-12-29 17:14:40 - INFO - All outputs saved to: /home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/software/test_outputs/jv_analysis_20251229_171424
+2025-12-29 17:14:40 - INFO - ================================================================================

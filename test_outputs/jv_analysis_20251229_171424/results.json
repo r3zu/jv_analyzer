@@ -1,0 +1,149 @@
+{
+  "output_directory": "/home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/software/test_outputs/jv_analysis_20251229_171424",
+  "combined_iv_plot_path": "/home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/software/test_outputs/jv_analysis_20251229_171424/combined_iv_curves.png",
+  "n_id": 1.087903445478398,
+  "J0_mAcm2": 9.717924224842804e-12,
+  "R2": 0.9432373993753559,
+  "fit_plot_path": "/home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/software/test_outputs/jv_analysis_20251229_171424/global_fit_lnJgen_vs_Voc.png",
+  "iv_params_plot_path": "/home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/software/test_outputs/jv_analysis_20251229_171424/1sun_iv_with_parameters.png",
+  "one_sun_intensity": "1",
+  "one_sun_file": "/home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/20250715_Multispectra/1000/EW152.xlsx",
+  "Voc_1sun_V": 0.7850908457770714,
+  "Jgen_1sun_mAcm2": 16.449609523809524,
+  "S0_pseudo_mAcm2_per_V": -588.5150025118932,
+  "S_real_mAcm2_per_V": 65.08757549603169,
+  "alpha": 0.11059628933540458,
+  "Rs_int_Ohm": 32.53505552167726,
+  "sigma_S_per_cm": 0.0731811377843205,
+  "summary_table": [
+    {
+      "intensity": "0.1",
+      "file": "/home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/20250715_Multispectra/100/EW152.xlsx",
+      "Voc_V": 0.7375750818357152,
+      "Jgen_mAcm2": 3.2632904761904764,
+      "Jgen_method": "min_voltage",
+      "Jgen_V_window": [
+        -2.0,
+        -2.0
+      ]
+    },
+    {
+      "intensity": "0.2",
+      "file": "/home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/20250715_Multispectra/200/EW152.xlsx",
+      "Voc_V": 0.7561006530442439,
+      "Jgen_mAcm2": 4.93865,
+      "Jgen_method": "min_voltage",
+      "Jgen_V_window": [
+        -2.0,
+        -2.0
+      ]
+    },
+    {
+      "intensity": "0.3",
+      "file": "/home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/20250715_Multispectra/300/EW152.xlsx",
+      "Voc_V": 0.7716244353952344,
+      "Jgen_mAcm2": 8.238240476190477,
+      "Jgen_method": "min_voltage",
+      "Jgen_V_window": [
+        -2.0,
+        -2.0
+      ]
+    },
+    {
+      "intensity": "0.5",
+      "file": "/home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/20250715_Multispectra/500/EW152.xlsx",
+      "Voc_V": 0.7716244353952344,
+      "Jgen_mAcm2": 8.238240476190477,
+      "Jgen_method": "min_voltage",
+      "Jgen_V_window": [
+        -2.0,
+        -2.0
+      ]
+    },
+    {
+      "intensity": "0.7",
+      "file": "/home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/20250715_Multispectra/700/EW152.xlsx",
+      "Voc_V": 0.7796836512988472,
+      "Jgen_mAcm2": 11.653609523809523,
+      "Jgen_method": "min_voltage",
+      "Jgen_V_window": [
+        -2.0,
+        -2.0
+      ]
+    },
+    {
+      "intensity": "1",
+      "file": "/home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/20250715_Multispectra/1000/EW152.xlsx",
+      "Voc_V": 0.7850908457770714,
+      "Jgen_mAcm2": 16.449609523809524,
+      "Jgen_method": "min_voltage",
+      "Jgen_V_window": [
+        -2.0,
+        -2.0
+      ]
+    },
+    {
+      "intensity": "1.2",
+      "file": "/home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/20250715_Multispectra/1200/EW152.xlsx",
+      "Voc_V": 0.7858316080923592,
+      "Jgen_mAcm2": 20.008285714285716,
+      "Jgen_method": "min_voltage",
+      "Jgen_V_window": [
+        -2.0,
+        -2.0
+      ]
+    }
+  ],
+  "nonlinear_fit_results": {
+    "n_id_nonlinear": 1.1130755154322793,
+    "J0_nonlinear_mAcm2": 1.7868784501385264e-11,
+    "R2_nonlinear": 0.9338350909482193,
+    "ln_J0_fit": -24.747965808019387,
+    "Jgen_1sun_ref": 16.449609523809524,
+    "n_id_from_slope": 1.113075515432278,
+    "V_zero_crossing": 0.7878193153187535,
+    "slope_at_zero": 575.2058059604909,
+    "method": "logarithmic_fitting_excluding_1sun_with_slope_analysis"
+  },
+  "nonlinear_fit_plot_path": "/home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/software/test_outputs/jv_analysis_20251229_171424/nonlinear_diode_fit.png",
+  "series_resistance_from_slope_nid": {
+    "S0_pseudo_mAcm2_per_V": -575.2058059598659,
+    "S0_pseudo_Acm2_per_V": -0.5752058059598659,
+    "alpha_from_slope_nid": 0.11315528254694474,
+    "Rs_int_from_slope_nid_Ohm": 32.44144562864584,
+    "sigma_from_slope_nid_S_per_cm": 0.0733923021867434,
+    "n_id_used": 1.113075515432278
+  },
+  "Rp_fit_results": {
+    "Rp_Ohm": 258.9595323840414,
+    "R2_dark_fit": -Infinity,
+    "J0_fixed_mAcm2": 1.7868784501385264e-11,
+    "n_id_fixed": 1.113075515432278,
+    "Rs_fixed_Ohm": 32.44144562864584,
+    "fit_success": true,
+    "method": "fixed_params_fit_Rp_only"
+  },
+  "Rp_fit_plot_path": "/home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/software/test_outputs/jv_analysis_20251229_171424/dark_jv_fit_Rp.png",
+  "full_dark_fit_results": {
+    "J0_full_fit_mAcm2": 5.243719378785851e-09,
+    "n_id_full_fit": 1.5735100734829495,
+    "Rs_full_fit_Ohm": 22.76145350825572,
+    "Rp_full_fit_Ohm": 10301.774771018832,
+    "J0_std_err": 8.537519335612887e-09,
+    "n_id_std_err": 0.05895672749200594,
+    "Rs_std_err": 0.17384571999391368,
+    "Rp_std_err": 3966.1765703894557,
+    "R2_full_fit": 0.9993931134004176,
+    "RMSE_mAcm2": 0.7339561902088699,
+    "fit_method": "curve_fit",
+    "fit_success": true,
+    "initial_guesses": {
+      "J0": 1.7868784501385264e-11,
+      "n_id": 1.113075515432278,
+      "Rs": 32.44144562864584,
+      "Rp": 258.9595323840414
+    },
+    "method": "full_4param_simultaneous_fit"
+  },
+  "full_dark_fit_plot_path": "/home/reza-aliakbari/Documents/PR/Jena Master/HiWi - Dr. Hoppe/iv_curve/software/test_outputs/jv_analysis_20251229_171424/dark_jv_full_fit.png"
+}

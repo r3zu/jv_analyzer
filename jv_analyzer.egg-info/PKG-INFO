@@ -1,0 +1,100 @@
+Metadata-Version: 2.4
+Name: jv-analyzer
+Version: 1.0.0
+Summary: Solar cell parameter extraction from J-V measurements
+Author: JV Analysis Team
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.7
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Topic :: Scientific/Engineering :: Physics
+Requires-Python: >=3.7
+Description-Content-Type: text/markdown
+Requires-Dist: numpy>=1.20.0
+Requires-Dist: pandas>=1.3.0
+Requires-Dist: matplotlib>=3.3.0
+Requires-Dist: scipy>=1.7.0
+Requires-Dist: openpyxl>=3.0.0
+Dynamic: author
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+# JV Curve Analyzer
+
+Software for analyzing J-V (Current-Voltage) curves from solar cell measurements.
+
+## Installation
+
+```bash
+cd software
+pip install -r requirements.txt
+```
+
+## Usage
+
+```python
+from jv_analyzer import run_full_pipeline
+
+results = run_full_pipeline(
+    files={
+        "0.1": "path/to/0.1sun.xlsx",
+        "0.5": "path/to/0.5sun.xlsx",
+        "1": "path/to/1sun.xlsx",
+        "dark": "path/to/dark.xlsx"
+    },
+    area_cm2=0.42,
+    temp_K=298.15,
+    thickness_cm=1.0,
+    one_sun_intensity="1",
+    save_dir="./output"  # Base directory where output folders will be created
+)
+
+# Access results
+print(f"n_id: {results['n_id']}")
+print(f"J0: {results['J0_mAcm2']} mA/cm²")
+print(f"Voc: {results['Voc_1sun_V']} V")
+print(f"Output directory: {results['output_directory']}")
+```
+
+## Output Structure
+
+Each run creates a new timestamped folder (e.g., `jv_analysis_20250115_143022/`) containing:
+
+- **Plots** (PNG files):
+  - `combined_iv_curves.png` - All IV curves together
+  - `global_fit_lnJgen_vs_Voc.png` - Linear fit plot
+  - `nonlinear_diode_fit.png` - Nonlinear diode fit plot
+  - `1sun_iv_with_parameters.png` - 1-sun curve with parameters
+  - `dark_jv_fit_Rp.png` - Dark JV fit (if dark file provided)
+  - `dark_jv_full_fit.png` - Full 4-parameter fit (if dark file provided)
+
+- **Results**:
+  - `results.json` - All analysis results in JSON format
+  - `execution_log.txt` - Detailed execution log of each step
+
+## Features
+
+- Automatic timestamped output folders for each run
+- Comprehensive execution logging
+- JSON export of all results
+- Step-by-step progress tracking
+- Error handling with detailed error messages
+
+## Structure
+
+- `constants.py` - Physical constants
+- `config.py` - Configuration dataclass
+- `io.py` - Excel file reading
+- `features.py` - Feature extraction (Voc, Jgen, slope)
+- `fitting.py` - Fitting functions
+- `calculations.py` - Resistance calculations
+- `plotting.py` - Visualization functions
+- `pipeline.py` - Main pipeline orchestrator
